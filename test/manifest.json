@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "display": {
+  "version": "0.1.1",
+  "record": "U0ZSTAEBAQABAQAAAEI0APcMrmmNLnSYTRNcHy0ioCRj8eQ5iE2M7YQ3WNXnXKCGAMeDI20wFLiWEtL6Q0fMjXsxQ6h+bJvwFzc3NTan0cF9vK+9nRRlwhZtaQdj275oOBi4SYh1JaidM9qIZeZDiQg=",
+  "url": "https://fw.jdsdesigns.ca/files/display-0.1.1.bin",
+  "size": 3424768,
+  "notes": "OTA Update Test"
+ },
+ "feeder": {
+  "version": "0.1.1",
+  "notes": "OTA Update Test"
+ }
+}
