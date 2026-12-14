@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "display": {
-  "version": "0.1.1",
-  "record": "U0ZSTAEBAQABAQAAAEI0APcMrmmNLnSYTRNcHy0ioCRj8eQ5iE2M7YQ3WNXnXKCGAMeDI20wFLiWEtL6Q0fMjXsxQ6h+bJvwFzc3NTan0cF9vK+9nRRlwhZtaQdj275oOBi4SYh1JaidM9qIZeZDiQg=",
-  "url": "https://fw.jdsdesigns.ca/files/display-0.1.1.bin",
-  "size": 3424768,
-  "notes": "OTA Update Test"
+  "version": "0.1.2",
+  "record": "U0ZSTAEBAQABAgAAIEI0AHNk+lE05z009HKFKvWySk+Bx1Vb4toxg5oIE8sAYDKxAL02AOcy0M01uMxWhW/OjMEw7CGB69JEDquytE+ZzRWMWXDm8oULUFyKeRO/T4g1gpWomHDsKj/poH9zW8W8iGw=",
+  "url": "https://fw.jdsdesigns.ca/files/display-0.1.2.bin",
+  "size": 3424800,
+  "notes": "ota update fix"
  },
  "feeder": {
   "version": "0.1.1",
-  "notes": "OTA Update Test"
+  "notes": "No changes."
  }
 }
