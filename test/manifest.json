@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "display": {
-  "version": "0.1.2",
-  "record": "U0ZSTAEBAQABAgAAIEI0AHNk+lE05z009HKFKvWySk+Bx1Vb4toxg5oIE8sAYDKxAL02AOcy0M01uMxWhW/OjMEw7CGB69JEDquytE+ZzRWMWXDm8oULUFyKeRO/T4g1gpWomHDsKj/poH9zW8W8iGw=",
-  "url": "https://fw.jdsdesigns.ca/files/display-0.1.2.bin",
-  "size": 3424800,
-  "notes": "ota update fix"
+  "version": "0.9.0",
+  "record": "U0ZSTAEBAQAJAAAAwBg1ABoPeFlRlLKzSf+7hzVlKlSrgxNoHFhih+mXTNGGw1pGAA2q154mW+puBwOhMQeJzYVhCn0NJ8XicLX3PGt2NW8hGroGy2NUnfJqhCMDU0Jfo2c5o8Z2YHracPqb6iAAoUs=",
+  "url": "https://fw.jdsdesigns.ca/files/display-0.9.0.bin",
+  "size": 3479744,
+  "notes": "Christmas comes to the tank: decorations in the days before, and presents on Christmas Day.\nNew fish arrive with sparkles and swim in.\nNewborn fish now come out from behind a parent.\nFish chase their food better and eat it from the mouth.\nClearer update messages on the setup page and the tank.\nClearer wording on the Home, Fish and Collection pages.\nSmall fixes."
  },
  "feeder": {
-  "version": "0.1.1",
-  "notes": "No changes."
+  "version": "0.9.0",
+  "notes": "None"
  }
 }
