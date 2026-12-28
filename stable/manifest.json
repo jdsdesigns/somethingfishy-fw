@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "display": {
+  "version": "1.0.0",
+  "record": "U0ZSTAEBAQEAAAAAQM82AGGo5zF3PEYrcppRosYojltK2UqB6bSxs/CkiRFi7HtYAECZmzW8iOvJfvC6J5DqdEGie0Si3h3JBqUkbmUzYnBQMeXSjHVtAwFTcvUxQl9u4eLvCL6lGMMU6SGT6WSfH6s=",
+  "url": "https://fw.jdsdesigns.ca/files/display-1.0.0.bin",
+  "size": 3592000,
+  "notes": "Each flake feeds a fish twice as much, so feeding takes fewer shakes.\nSeven new reef fish.\nNew fish cards in the Collection, with scientific names.\nSmoother picture.\nDrawn fish look better when they blink and paddle.\nClearer update messages.\nSmall fixes."
+ },
+ "feeder": {
+  "version": "1.0.0",
+  "notes": "Updates work right after pairing with a new tank."
+ }
+}
