@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "display": {
-  "version": "0.9.0",
-  "record": "U0ZSTAEBAQAJAAAAwBg1ABoPeFlRlLKzSf+7hzVlKlSrgxNoHFhih+mXTNGGw1pGAA2q154mW+puBwOhMQeJzYVhCn0NJ8XicLX3PGt2NW8hGroGy2NUnfJqhCMDU0Jfo2c5o8Z2YHracPqb6iAAoUs=",
-  "url": "https://fw.jdsdesigns.ca/files/display-0.9.0.bin",
-  "size": 3479744,
-  "notes": "Christmas comes to the tank: decorations in the days before, and presents on Christmas Day.\nNew fish arrive with sparkles and swim in.\nNewborn fish now come out from behind a parent.\nFish chase their food better and eat it from the mouth.\nClearer update messages on the setup page and the tank.\nClearer wording on the Home, Fish and Collection pages.\nSmall fixes."
+  "version": "1.0.0",
+  "record": "U0ZSTAEBAQEAAAAAQM82AGGo5zF3PEYrcppRosYojltK2UqB6bSxs/CkiRFi7HtYAECZmzW8iOvJfvC6J5DqdEGie0Si3h3JBqUkbmUzYnBQMeXSjHVtAwFTcvUxQl9u4eLvCL6lGMMU6SGT6WSfH6s=",
+  "url": "https://fw.jdsdesigns.ca/files/display-1.0.0.bin",
+  "size": 3592000,
+  "notes": "Each flake feeds a fish twice as much, so feeding takes fewer shakes.\nSeven new reef fish.\nNew fish cards in the Collection, with scientific names.\nSmoother picture.\nDrawn fish look better when they blink and paddle.\nClearer update messages.\nSmall fixes."
  },
  "feeder": {
-  "version": "0.9.0",
-  "notes": "None"
+  "version": "1.0.0",
+  "notes": "Updates work right after pairing with a new tank."
  }
 }
